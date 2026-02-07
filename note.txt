@@ -1,0 +1,22 @@
+##List of algorithms and sorting yet to learn
+
+1. Graph structures
+2. Union-Find DS
+3. Fenwick Tree
+4. Segment Tree
+5. Recursion Tree
+6. Graph Traversal
+7. Min Spanning Tree
+8. SS Shortest Path
+9. Cycle finding
+10. Suffix finding
+11. Suffix Tree
+12. Suffix Array
+13. Geometry (Polygon)
+14. Convex Hull
+15. Network Flow
+16. Graph Matching
+17. Min Vertex Cover
+18. Steiner Tree
+19. Travelling Salesman Problem
+20. NP-complete Reductions
